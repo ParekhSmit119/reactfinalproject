@@ -1,0 +1,13 @@
+export const login = (username, password) => (dispatch) => {
+  if (username && password) {
+    dispatch({
+      type: "LOGIN_SUCCESS",
+      payload: { username },
+    });
+  }
+};
+
+export const logout = () => ({
+  type: "LOGOUT",
+});
+

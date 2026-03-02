@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "title": "Wireless Headphones",
+      "price": 99.99,
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRSmJobvogMUfkcyzgEHF_w6hAijuYnE-XQ2ywyXOUJAQJ0zJR15pyllXWrBDuR0uoaFJLdu9iNjJDTaUTjgHQl661X4_hM",
+      "category": "Electronics",
+      "description": "Comfortable over-ear wireless headphones with noise cancellation.",
+      "id": 1
+    },
+    {
+      "title": "Gaming Mouse",
+      "price": 49.99,
+      "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQGxzjmYtsngfthmk9Nmfr8ISNczSYSM2priZo00Y6sXqyJ29h4Gu8ZqrUUnpnrQmk-MSjMOrmFGPj9FFOrSjhvXd_igNhoH0PHGN2BTj1Nxq_ADvFTjMu06KHy50RV&usqp=CAc",
+      "category": "Electronics",
+      "description": "High precision gaming mouse with customizable DPI.",
+      "id": 2
+    },
+    {
+      "title": "Office Chair",
+      "price": 199.99,
+      "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSo_alo000_HvTG5ydqEAhFETucMsxIOoK0b65WMlr1MS4q_c6GNipp05Qf4RZyWkhDpVC3icR6Un6eCS6MmLSmF6u3dbxr8mQgx2UIAAjJ6I-xDWnRKlEDUnalZmBuLCt_jUjcsQ&usqp=CAc",
+      "category": "Furniture",
+      "description": "Ergonomic office chair with lumbar support.",
+      "id": 3
+    },
+    {
+      "title": "Bottel",
+      "price": 24.99,
+      "image": "https://www.sigmaaldrich.com/deepweb/assets/sigmaaldrich/product/images/197/391/7aab7449-1dde-4d75-81bf-cd8ea30e8797/640/7aab7449-1dde-4d75-81bf-cd8ea30e8797.jpg",
+      "category": "Kitchen",
+      "description": "",
+      "id": 4
+    }
+  ]
+}
